@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/cadence/static/css/main.d9882466.css",
-    "main.js": "/cadence/static/js/main.7ea744f7.js",
+    "main.css": "/cadence/static/css/main.3e6445bb.css",
+    "main.js": "/cadence/static/js/main.aa380b03.js",
     "index.html": "/cadence/index.html",
-    "main.d9882466.css.map": "/cadence/static/css/main.d9882466.css.map",
-    "main.7ea744f7.js.map": "/cadence/static/js/main.7ea744f7.js.map"
+    "main.3e6445bb.css.map": "/cadence/static/css/main.3e6445bb.css.map",
+    "main.aa380b03.js.map": "/cadence/static/js/main.aa380b03.js.map"
   },
   "entrypoints": [
-    "static/css/main.d9882466.css",
-    "static/js/main.7ea744f7.js"
+    "static/css/main.3e6445bb.css",
+    "static/js/main.aa380b03.js"
   ]
 }
