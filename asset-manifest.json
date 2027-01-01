@@ -1,11 +1,11 @@
 {
   "files": {
     "main.css": "/cadence/static/css/main.ababcd1e.css",
-    "main.js": "/cadence/static/js/main.002897ec.js",
+    "main.js": "/cadence/static/js/main.2d4e8495.js",
     "index.html": "/cadence/index.html"
   },
   "entrypoints": [
     "static/css/main.ababcd1e.css",
-    "static/js/main.002897ec.js"
+    "static/js/main.2d4e8495.js"
   ]
 }
